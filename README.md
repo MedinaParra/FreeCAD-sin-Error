@@ -1,3 +1,11 @@
+# Duplicate legacy repository — development moved
+
+> This repository duplicates the early `FreeCAD-Android` prototype and is retained only for historical comparison. The canonical Android CAD platform is **[MedinaParra/FreeCAD-Native](https://github.com/MedinaParra/FreeCAD-Native)**.
+>
+> Do not add new features here. Before archiving, compare its final tree with FreeCAD-Native and migrate only genuinely unique, tested material.
+
+---
+
 # FreeCAD Android Native
 
 Un prototipo nativo, sin conexión (completamente local) y de alto rendimiento para portar progresivamente las funcionalidades de **FreeCAD** al sistema operativo Android.
